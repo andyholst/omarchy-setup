@@ -1,0 +1,182 @@
+{
+  "generated": "2026-12-11T07:58:15Z",
+  "host": "omarchy",
+  "omarchy_version": "4.6.1-1",
+  "bar": "yakumy.station",
+  "plugins": [
+    {
+      "id": "yakumy.station",
+      "name": "Station",
+      "url": "https://github.com/Yakumy/Station.git",
+      "ref": "55672a01e620d351a67eb6751279ee8e30c727a5",
+      "kinds": [
+        "bar",
+        "bar-widget",
+        "service"
+      ],
+      "placement": "bar",
+      "dirty": false
+    },
+    {
+      "id": "dizziee.system-updates",
+      "name": "System Updates",
+      "url": "https://github.com/JJDizz1L/dizziee.system-updates.git",
+      "ref": "7534407aa99fdf5f22953dab544665efc71db6aa",
+      "kinds": [
+        "bar-widget"
+      ],
+      "placement": "centerEnd",
+      "dirty": false
+    },
+    {
+      "id": "io.github.i12bp8.netneighbors",
+      "name": "NetNeighbors",
+      "url": "https://github.com/i12bp8/omarchy-netneighbours.git",
+      "ref": "c89d30c9acd0d7d192c59839d287c9b475b0e026",
+      "kinds": [
+        "bar-widget"
+      ],
+      "placement": "centerEnd",
+      "dirty": false
+    },
+    {
+      "id": "io.github.twiking.omacontrol",
+      "name": "OmaControl",
+      "url": "https://github.com/twiking/omacontrol.git",
+      "ref": "631da00ec5aaa9866cc593952a393facdf1eb8cf",
+      "kinds": [
+        "bar-widget",
+        "service"
+      ],
+      "placement": "centerEnd",
+      "dirty": false
+    },
+    {
+      "id": "luca.obsidian-daily",
+      "name": "Obsidian Daily",
+      "url": "https://github.com/LucaNerlich/obsidian-daily-qs.git",
+      "ref": "0f04f26c4a4b5fe7b14ca625a86c7d6d51b6cce9",
+      "kinds": [
+        "bar-widget"
+      ],
+      "placement": "centerEnd",
+      "dirty": false
+    },
+    {
+      "id": "ozdil.security-sentinel",
+      "name": "Security Sentinel",
+      "url": "https://github.com/ozdil/omarchy-security-sentinel.git",
+      "ref": "845dcfcdad70908677122638382e99c1553e4e69",
+      "kinds": [
+        "bar-widget"
+      ],
+      "placement": "centerEnd",
+      "dirty": false
+    },
+    {
+      "id": "techywilbur.pomodoro",
+      "name": "Pomodoro",
+      "url": "https://github.com/techywilbur/omarchy-pomodoro.git",
+      "ref": "475b130c9b38edbb9e5d61bc2c9cac546a788ac1",
+      "kinds": [
+        "service",
+        "bar-widget"
+      ],
+      "placement": "centerEnd",
+      "dirty": false
+    },
+    {
+      "id": "touchtype",
+      "name": "Touch Typing Trainer",
+      "url": "https://github.com/toha82-tech/touchtype.git",
+      "ref": "bff59477ca3feab4ed7f2c6a94bb79497b327ed1",
+      "kinds": [
+        "overlay",
+        "bar-widget"
+      ],
+      "placement": "centerEnd",
+      "dirty": false
+    },
+    {
+      "id": "ucmz851.omascan",
+      "name": "OmaScan",
+      "url": "https://github.com/ucmz851/omascan.git",
+      "ref": "9bce322eb48e524497cf22fcbe4a3fb854e0ff53",
+      "kinds": [
+        "bar-widget"
+      ],
+      "placement": "centerEnd",
+      "dirty": false
+    },
+    {
+      "id": "ucmz851.omasecurity",
+      "name": "OmaSecurity",
+      "url": "https://github.com/ucmz851/omasecurity.git",
+      "ref": "45077204d0f807c35a4e7a435a664d0b9c697a1e",
+      "kinds": [
+        "bar-widget"
+      ],
+      "placement": "centerEnd",
+      "dirty": false
+    },
+    {
+      "id": "jankeesvw.notification-center",
+      "name": "Notification Center",
+      "url": "https://github.com/jankeesvw/omarchy-notification-center.git",
+      "ref": "64886e934478d9cf0d8c8b4cd319a79567431b8c",
+      "kinds": [
+        "service",
+        "bar-widget"
+      ],
+      "placement": "left",
+      "dirty": false
+    },
+    {
+      "id": "ssupt.audio-control",
+      "name": "Advanced Audio Control",
+      "url": "https://github.com/ssupt/omarchy-audio-control.git",
+      "ref": "71c0b6a695b6aa10c66d550e462c79919eebdf2d",
+      "kinds": [
+        "bar-widget",
+        "panel"
+      ],
+      "placement": "left",
+      "dirty": false
+    },
+    {
+      "id": "agx.screen-time",
+      "name": "Screen Time",
+      "url": "https://github.com/ax1g/quickshell-screentime-plugin.git",
+      "ref": "42ca30751cf3e623e615cbb54d9bf874927560a1",
+      "kinds": [
+        "service",
+        "bar-widget"
+      ],
+      "placement": "right",
+      "dirty": false
+    },
+    {
+      "id": "io.github.juancasanueva.plugin-manager",
+      "name": "Plugin Manager",
+      "url": "https://github.com/juancasanueva/omarchy-plugin-manager.git",
+      "ref": "3123f7c55931c5aa9be8c044ffc53f74d32d96ab",
+      "kinds": [
+        "bar-widget",
+        "panel"
+      ],
+      "placement": "right",
+      "dirty": false
+    },
+    {
+      "id": "sero.local-ai",
+      "name": "Local AI",
+      "url": "https://github.com/0xSero/omarchy-local-ai.git",
+      "ref": "5b59355a5d19c200190d3bba6d970d0009fdbdb5",
+      "kinds": [
+        "bar-widget"
+      ],
+      "placement": "right",
+      "dirty": false
+    }
+  ]
+}
